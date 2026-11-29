@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:2a003f,100:ff00c8&animation=twinkling&text=JOSUÉ%20OBADOVSKI&fontSize=45&fontColor=ffffff"/>
@@ -8,7 +9,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=900&color=ffd200&center=true&vCenter=true&width=700&lines=Quality+Assurance;Manual+%26+Functional+Testing;API+Testing+%7C+Postman+%7C+SQL"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=900&color=ffd200&center=true&vCenter=true&width=700&lines=IT+Operations;Information+Systems;Software+Testing"/>
 </div>
 
 ---
@@ -19,11 +20,14 @@
 <tr>
 <td width="60%" valign="top">
 
-B.Sc. in Software Engineering and Technology Degree in Systems Analysis and Development.  
+B.Sc. in Software Engineering and Technology Degree in Systems Analysis and Development.
 
-Focused on Quality Assurance, Manual & Functional Testing, API Testing, Postman and SQL.
+Over 10 years of professional experience in production, inventory control and operational processes, with an academic background in information systems, databases and software testing.
 
-Building practical QA projects involving test cases, bug reporting and software validation.
+Seeking my first professional opportunity in technology, with an interest in IT Operations, Information Systems and Software Testing.
+
+Available for fully remote work.
+
 </td>
 
 <td width="40%" align="right">
